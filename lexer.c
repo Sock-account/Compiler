@@ -100,7 +100,7 @@ Token *lexer(FILE *file) {
             semi_token->value = malloc(sizeof(char) * 2);
             semi_token->value[0] = current[current_index];
             semi_token->value[1] = '\0';
-            print_token(*semi_token);
+            //print_token(*semi_token);
             tokens[tokens_index] = *semi_token;
             tokens_index++;
             current_index++;
@@ -112,7 +112,7 @@ Token *lexer(FILE *file) {
             opar_token->value = malloc(sizeof(char) * 2);
             opar_token->value[0] = current[current_index];
             opar_token->value[1] = '\0';
-            print_token(*opar_token);
+            //print_token(*opar_token);
             tokens[tokens_index] = *opar_token;
             tokens_index++;
             current_index++;
@@ -124,21 +124,21 @@ Token *lexer(FILE *file) {
             clopar_token->value = malloc(sizeof(char) * 2);
             clopar_token->value[0] = current[current_index];
             clopar_token->value[1] = '\0';
-            print_token(*clopar_token);
+            //print_token(*clopar_token);
             tokens[tokens_index] = *clopar_token;
             tokens_index++;
             current_index++;
 
         }else if (isdigit(current[current_index])) {
             Token digit_token = generate_number(current, current_index);
-            print_token(digit_token);
+            //print_token(digit_token);
             tokens[tokens_index] = digit_token;
             tokens_index++;
             current_index += strlen(digit_token.value);
 
         }else if (isalpha(current[current_index])) {
             Token *keyword_token = generate_keyword(current, current_index);
-            print_token(*keyword_token);
+            //print_token(*keyword_token);
             tokens[tokens_index] = *keyword_token;
                 tokens_index++;
             current_index += strlen(keyword_token->value);
@@ -151,18 +151,8 @@ Token *lexer(FILE *file) {
             exit(-1);
         }
     }
+    tokens[tokens_index].type = END_OF_TOKENS;
+    tokens[tokens_index].value = NULL;
     return tokens;
-}
-int main() {
-    FILE *file;
-    file = fopen("test.txt", "r");
-    Token *tokens = lexer(file);
-    int tokens_index = 0;
-    while(tokens[tokens_index].value != '\0'){
-        printf("%s", tokens[tokens_index].value);
-        printf("\n");
-        tokens_index++;
-    } 
-
 }
 

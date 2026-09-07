@@ -10,7 +10,9 @@ FILE *file;
 file = fopen("test.txt" , "r");
 
 Token *tokens = lexer(file);
-
-	for(size_t i = 0; tokens[i].type != END_OF_TOKENS){
-
+	for(size_t i = 0; tokens[i].type != END_OF_TOKENS; i++){
+	print_token(tokens[i]);
 	}
+
+	return 0;
+}
