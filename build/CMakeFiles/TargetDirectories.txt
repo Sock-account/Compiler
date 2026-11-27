@@ -1,0 +1,4 @@
+/home/Owner/Documents/GitHub/Compiler/build/CMakeFiles/Compiler.dir
+/home/Owner/Documents/GitHub/Compiler/build/CMakeFiles/T_test.dir
+/home/Owner/Documents/GitHub/Compiler/build/CMakeFiles/edit_cache.dir
+/home/Owner/Documents/GitHub/Compiler/build/CMakeFiles/rebuild_cache.dir

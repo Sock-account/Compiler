@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/Owner/Documents/GitHub/Compiler/build",
+  "command": "/usr/bin/gcc -g -std=gnu11 -o CMakeFiles/Compiler.dir/main.c.o -c /home/Owner/Documents/GitHub/Compiler/main.c",
+  "file": "/home/Owner/Documents/GitHub/Compiler/main.c",
+  "output": "/home/Owner/Documents/GitHub/Compiler/build/CMakeFiles/Compiler.dir/main.c.o"
+},
+{
+  "directory": "/home/Owner/Documents/GitHub/Compiler/build",
+  "command": "/usr/bin/gcc -g -std=gnu11 -o CMakeFiles/T_test.dir/test.c.o -c /home/Owner/Documents/GitHub/Compiler/test.c",
+  "file": "/home/Owner/Documents/GitHub/Compiler/test.c",
+  "output": "/home/Owner/Documents/GitHub/Compiler/build/CMakeFiles/T_test.dir/test.c.o"
+}
+]
